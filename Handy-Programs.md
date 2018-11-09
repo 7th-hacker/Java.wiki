@@ -3,3 +3,4 @@
 ## 1. How to read Property File
 ## 2. How to trim String
 ## 3. How to Trim String elements of an Array
+## 4. How to split a String
